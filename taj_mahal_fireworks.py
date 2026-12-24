@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 ukk1019-yhat
+# All rights reserved.
 """
 TAJ MAHAL FIREWORKS — Glowing Golden-White ASCII Art Animation
 Seamless 16-second vertical 9:16 (1080x1920, 60 fps) fireworks show over the Taj Mahal

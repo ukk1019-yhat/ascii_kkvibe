@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 ukk1019-yhat
+# All rights reserved.
 """
 NEON RAIN ASCII — Cyberpunk Street at Night ("UKK CITY")
 Seamless 15-second vertical 9:16 (1080x1920, 60 fps) glowing colored ASCII art video.

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 ukk1019-yhat
+# All rights reserved.
 """Crystal Castle: a golden seed awakens a glass castle and blooming garden over a reflective moat.
 
 A 16.0 s seamless loop (9:16, 60 fps). Python, numpy, pygame-ce and GLSL through
